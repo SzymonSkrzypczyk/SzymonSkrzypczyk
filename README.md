@@ -1,6 +1,6 @@
 <div align="center">
   
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=35&duration=3000&pause=1000&color=3B88C3&center=true&vCenter=true&multiline=true&width=800&height=120&lines=Hi+there%2C+I'm+Szymon+Skrzypczyk+%F0%9F%91%8B;Junior+Software+Engineer+%40+IBM)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=35&duration=3000&pause=1000&color=3B88C3&center=true&vCenter=true&multiline=true&width=1000&height=120&lines=Hi+there%2C+I'm+Szymon+Skrzypczyk+%F0%9F%91%8B;Geospatial+Machine+Learning+Engineer+%40+RadScan)](https://git.io/typing-svg)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Welcome%20to%20my%20Profile!&fontSize=42&fontAlignY=30&animation=twinkling&fontColor=gradient" width="100%"/>
 
@@ -9,7 +9,8 @@
 ## 💫 About Me
 
 🎓 **Space technologies Student** @ AGH University of Science and Technology  
-💼 **Junior Software Engineer** @ IBM, Krakow Lab  
+💼 **Geospatial Machine Learning Engineer** @ RadScan  
+💼 IBM Alumn     
 📍 Based in **Krakow, Poland**  
 🚀 Passionate about constant learning and exploring new technologies  
 🌱 Currently focusing on **distributed computing** and expanding my **DevOps skillset**  
@@ -17,7 +18,7 @@
 ```python
 class SzymonSkrzypczyk:
     def __init__(self):
-        self.role = "Junior Software Engineer @ IBM"
+        self.role = "Geospatial Machine Learning Engineer @ RadScan"
         self.location = "Krakow, Poland"
         self.education = "Space technologies Student @ AGH"
         self.interests = ["Distributed Computing", "DevOps", "Mobile Development"]
@@ -132,12 +133,17 @@ Intelligent CV generation powered by Large Language Models
 
 ```yaml
 Current:
+  - Role: Geospatial Machine Learning Engineer
+    Company: RadScan
+    Location: Krakow, Poland
+    Period: December 2026 - Present
+    
+Previous:
   - Role: Junior Software Engineer
     Company: IBM
     Location: Krakow, Poland
-    Period: January 2026 - Present
-    
-Previous:
+    Period: January 2026 - November 2026
+
   - Role: Software Developer Intern
     Company: IBM
     Period: January 2025 - December 2025
